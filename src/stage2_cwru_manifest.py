@@ -169,7 +169,7 @@ def write_csv(records, destination):
     """Write only to an explicit output path. Never overwrite an existing file."""
     destination = Path(destination)
     with destination.open("x", encoding="utf-8", newline="") as output:
-        writer = csv.DictWriter(output, fieldnames=FIELDS)
+        writer = csv.DictWriter(output, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(records)
 
