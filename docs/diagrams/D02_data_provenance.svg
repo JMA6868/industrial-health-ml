@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc"><title id="title">Data provenance &amp; preprocessing</title><desc id="desc">Verify acquisition context before designing features or evaluation. Audit provenance before modeling, not only after observing performance.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#64798D"/></marker></defs><rect width="1600" height="900" fill="#FFFFFF"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="70" y="40" font-size="18" font-weight="700" fill="#47718D">INDUSTRIALSENSE AI  /  D02</text>
+<text x="70" y="86" font-size="43" font-weight="700" fill="#142B49">Data provenance &amp; preprocessing</text>
+<text x="70" y="120" font-size="24" font-weight="400" fill="#50667C">Verify acquisition context before designing features or evaluation</text>
+<polyline points="530,217 570,217" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1030,217 1070,217" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1300,290 1300,330 300,330 300,365" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="800,330 800,365" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1300,330 1300,365" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="70" y="145" width="460" height="145" rx="12" fill="#142B49" stroke="#142B49" stroke-width="2"/>
+<text x="92" y="181" font-size="25" font-weight="700" fill="#FFFFFF">Acquisition context</text>
+<text x="92" y="212" font-size="22" font-weight="400" fill="#CAD9E8">Motor / dynamometer • DE sensor</text>
+<text x="92" y="241" font-size="22" font-weight="400" fill="#CAD9E8">EDM faults • sampling metadata</text>
+<rect x="570" y="145" width="460" height="145" rx="12" fill="#EEF4FB" stroke="#7DA6D1" stroke-width="2"/>
+<text x="592" y="181" font-size="25" font-weight="700" fill="#173C69">49 selected recordings</text>
+<text x="592" y="212" font-size="22" font-weight="400" fill="#294F73">4 Normal at 48 kHz</text>
+<text x="592" y="241" font-size="22" font-weight="400" fill="#294F73">45 Fault at 12 kHz</text>
+<rect x="1070" y="145" width="460" height="145" rx="12" fill="#EEF4FB" stroke="#7DA6D1" stroke-width="2"/>
+<text x="1092" y="181" font-size="25" font-weight="700" fill="#173C69">Validated recording inputs</text>
+<text x="1092" y="212" font-size="22" font-weight="400" fill="#294F73">MAT loading • finite values</text>
+<text x="1092" y="241" font-size="22" font-weight="400" fill="#294F73">Preserve recording ID / metadata</text>
+<rect x="70" y="365" width="460" height="145" rx="12" fill="#EEF4FB" stroke="#7DA6D1" stroke-width="2"/>
+<text x="92" y="401" font-size="25" font-weight="700" fill="#173C69">Stage 1 | Harmonize</text>
+<text x="92" y="432" font-size="22" font-weight="400" fill="#294F73">Target sampling: 12 kHz</text>
+<text x="92" y="461" font-size="22" font-weight="400" fill="#294F73">Normal calibration: IDs 97, 98</text>
+<rect x="570" y="365" width="460" height="145" rx="12" fill="#EAF6F2" stroke="#72AE9D" stroke-width="2"/>
+<text x="592" y="401" font-size="25" font-weight="700" fill="#16594C">Stage 2 | Fault subset</text>
+<text x="592" y="432" font-size="22" font-weight="400" fill="#245D56">37 SKF + 8 NTN • 15 proxy groups</text>
+<text x="592" y="461" font-size="22" font-weight="400" fill="#245D56">37 file RPM; 8 nominal fallbacks</text>
+<rect x="1070" y="365" width="460" height="145" rx="12" fill="#FFF5E7" stroke="#D5AD73" stroke-width="2"/>
+<text x="1092" y="401" font-size="25" font-weight="700" fill="#754918">Provenance limitations</text>
+<text x="1092" y="432" font-size="22" font-weight="400" fill="#815B2B">Gain / sensor calibration unknown</text>
+<text x="1092" y="461" font-size="22" font-weight="400" fill="#815B2B">Physical-bearing IDs unverified</text>
+<rect x="70" y="610" width="1460" height="135" rx="12" fill="#EDF1F5" stroke="#C2CCD7" stroke-width="2"/>
+<text x="92" y="646" font-size="25" font-weight="700" fill="#22374D">Interpretation guardrail</text>
+<text x="92" y="677" font-size="22" font-weight="400" fill="#3D5369">Manufacturer, defect size/depth and class coverage are confounded.</text>
+<text x="92" y="706" font-size="22" font-weight="400" fill="#3D5369">Resampling harmonizes sample rate; it does not establish acquisition equivalence.</text>
+<line x1="70" x2="1530" y1="793" y2="793" stroke="#CFD8E1" stroke-width="2"/>
+<text x="70" y="827" font-size="21" font-weight="600" fill="#344C65">Audit provenance before modeling, not only after observing performance.</text>
+<text x="70" y="863" font-size="18" font-weight="400" fill="#65798B">P1 §3 | Stage 1 acquisition audit | S2.5.1 RPM review</text>
+</g></svg>
