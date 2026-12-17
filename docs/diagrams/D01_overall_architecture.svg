@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc"><title id="title">Overall system architecture</title><desc id="desc">Two implemented research workflows | One shared engineering foundation. Separate research workflows; a Stage 1 → Stage 2 operational cascade has not been evaluated.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#64798D"/></marker></defs><rect width="1600" height="900" fill="#FFFFFF"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="70" y="40" font-size="18" font-weight="700" fill="#47718D">INDUSTRIALSENSE AI  /  D01</text>
+<text x="70" y="86" font-size="43" font-weight="700" fill="#142B49">Overall system architecture</text>
+<text x="70" y="120" font-size="24" font-weight="400" fill="#50667C">Two implemented research workflows | One shared engineering foundation</text>
+<polyline points="800,250 800,280 415,280 415,310" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="800,280 1185,280 1185,310" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="415,455 415,505" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1185,455 1185,505" fill="none" stroke="#64798D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="480" y="145" width="640" height="105" rx="12" fill="#142B49" stroke="#142B49" stroke-width="2"/>
+<text x="502" y="181" font-size="25" font-weight="700" fill="#FFFFFF">CWRU drive-end vibration data</text>
+<text x="502" y="212" font-size="22" font-weight="400" fill="#CAD9E8">49 recordings: 4 normal + 45 fault</text>
+<rect x="70" y="310" width="690" height="145" rx="12" fill="#EEF4FB" stroke="#7DA6D1" stroke-width="2"/>
+<text x="92" y="346" font-size="25" font-weight="700" fill="#173C69">Stage 1 | Anomaly detection</text>
+<text x="92" y="377" font-size="22" font-weight="400" fill="#294F73">Harmonize to 12 kHz • RMS windows</text>
+<text x="92" y="406" font-size="22" font-weight="400" fill="#294F73">Normal P99 threshold • recording rule</text>
+<rect x="840" y="310" width="690" height="145" rx="12" fill="#EAF6F2" stroke="#72AE9D" stroke-width="2"/>
+<text x="862" y="346" font-size="25" font-weight="700" fill="#16594C">Stage 2 | Fault diagnosis</text>
+<text x="862" y="377" font-size="22" font-weight="400" fill="#245D56">45 faults • geometry and RPM audit</text>
+<text x="862" y="406" font-size="22" font-weight="400" fill="#245D56">Raw + envelope features • fixed LR / RF</text>
+<rect x="70" y="505" width="690" height="115" rx="12" fill="#EEF4FB" stroke="#7DA6D1" stroke-width="2"/>
+<text x="92" y="541" font-size="25" font-weight="700" fill="#173C69">Normal / Abnormal</text>
+<text x="92" y="572" font-size="22" font-weight="400" fill="#294F73">45/45 evaluated faults; 0/2 normal alarms</text>
+<rect x="840" y="505" width="690" height="115" rx="12" fill="#EAF6F2" stroke="#72AE9D" stroke-width="2"/>
+<text x="862" y="541" font-size="25" font-weight="700" fill="#16594C">Inner race / Ball / Outer race</text>
+<text x="862" y="572" font-size="22" font-weight="400" fill="#245D56">Condition-group evaluation • OOF predictions</text>
+<rect x="70" y="675" width="1460" height="90" rx="12" fill="#EDF1F5" stroke="#C2CCD7" stroke-width="2"/>
+<text x="92" y="711" font-size="25" font-weight="700" fill="#22374D">Shared engineering foundation</text>
+<text x="92" y="742" font-size="22" font-weight="400" fill="#3D5369">Input validation  •  deterministic splits  •  regression tests  •  version control  •  evidence hashes</text>
+<line x1="70" x2="1530" y1="793" y2="793" stroke="#CFD8E1" stroke-width="2"/>
+<text x="70" y="827" font-size="21" font-weight="600" fill="#344C65">Separate research workflows; a Stage 1 → Stage 2 operational cascade has not been evaluated.</text>
+<text x="70" y="863" font-size="18" font-weight="400" fill="#65798B">P1 §§3–4 | Stage 1 df392c6 | Stage 2 6aec86b</text>
+</g></svg>
