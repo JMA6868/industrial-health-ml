@@ -31,11 +31,12 @@ def test_scale_changes_psd_not_relative_band_power():
     t = np.arange(3 * FS) / FS
     x = (1 + .4 * np.cos(2*np.pi*100*t)) * np.cos(2*np.pi*2000*t)
     x += np.sin(2*np.pi*30*t)
+    x += (1 + .3 * np.cos(2*np.pi*150*t)) * np.cos(2*np.pi*4000*t)
     f, a = spectra(x)
     _, b = spectra(5*x)
     for mode in MODES:
         np.testing.assert_allclose(b[mode], 25*a[mode], rtol=1e-7, atol=1e-12)
-        target = 30 if mode == "raw" else 100
+        target = {"raw": 30, "env_1k_3k": 100, "env_3k_5k": 150}[mode]
         assert band_summary(f, a[mode], target, 2)[2] == pytest.approx(
             band_summary(f, b[mode], target, 2)[2], abs=1e-8)
 
