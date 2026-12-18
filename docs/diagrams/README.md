@@ -6,8 +6,8 @@ Six English-language, 1600 × 900 (16:9) editable SVG diagrams for GitHub and pr
 |---|---|---|
 | [D01](D01_overall_architecture.svg) | Overall system architecture | All three versions |
 | [D02](D02_data_provenance.svg) | Data provenance & preprocessing | Middle / Detailed; LL01 companion |
-| [D03](D03_stage1_anomaly_detection.svg) | Stage 1 | Frozen anomaly detector | All three versions |
-| [D04](D04_stage2_physics_features.svg) | Stage 2 | Physics-informed features | Middle / Detailed |
+| [D03](D03_stage1_anomaly_detection.svg) | Stage 1 — Frozen anomaly detector | All three versions |
+| [D04](D04_stage2_physics_features.svg) | Stage 2 — Physics-informed features | Middle / Detailed |
 | [D05](D05_model_evaluation.svg) | Model evaluation & ablation | Middle / Detailed |
 | [D06](D06_evidence_reproducibility.svg) | Evidence & reproducibility | Middle / Detailed |
 
